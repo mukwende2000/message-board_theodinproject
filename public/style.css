@@ -1,0 +1,17 @@
+li {
+    outline: 1px solid red;
+    margin-block: 20px;
+    padding: 10px;
+    list-style: none;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: red;
+    font-size: 2rem;
+}

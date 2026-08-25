@@ -1,0 +1,17 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <%- include('nav') %>
+        <h1>New Message</h1>
+        <form action="/new" method="post">
+            <input type="text" id="user" name="user">
+            <input type="text" id="text" name="text">
+            <button type="submit">Submit</button>
+        </form>
+</body>
+
+</html>
